@@ -5,16 +5,16 @@
 class MiaConsole < Formula
   desc "Mia-Platform Console Next from the terminal, and a local stdio MCP server for AI tools"
   homepage "https://www.mia-platform.eu"
-  version "0.34.2"
+  version "0.34.4"
 
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/mia-platform/console-next-cli/releases/download/0.34.2/mia-console-0.34.2-aarch64-apple-darwin.tar.gz"
-    sha256 "8093a98516319c5a63124c2a3272c126b3a200b14ff874b9764fcd6097c342bc"
+    url "https://github.com/mia-platform/console-next-cli/releases/download/0.34.4/mia-console-0.34.4-aarch64-apple-darwin.tar.gz"
+    sha256 "cb21183c487afc12b505104f7d1d7a0d7d4ca58484b487e7f3c3d888dd2f26e7"
   else
-    url "https://github.com/mia-platform/console-next-cli/releases/download/0.34.2/mia-console-0.34.2-x86_64-apple-darwin.tar.gz"
-    sha256 "eaab0eda6631ecfd095afa0769f3fa4b8f6ba4656f978a32361e8206cd2bd731"
+    url "https://github.com/mia-platform/console-next-cli/releases/download/0.34.4/mia-console-0.34.4-x86_64-apple-darwin.tar.gz"
+    sha256 "e96e92251c4bb0c17a8b99e7406aa009896aff9441435cf1ba4061421d0357a1"
   end
 
   def install
