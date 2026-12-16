@@ -5,16 +5,16 @@
 class MiaFlow < Formula
   desc "Mia-Platform Flow from the command line, for people and AI agents"
   homepage "https://www.mia-platform.eu"
-  version "0.8.2"
+  version "0.8.3"
 
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/mia-platform/flow-cli/releases/download/0.8.2/mia-flow-0.8.2-aarch64-apple-darwin.tar.gz"
-    sha256 "ffbbc5703b6a46ab488324d29b58409fbc05695c91b7abc26205e8e93521fd94"
+    url "https://github.com/mia-platform/flow-cli/releases/download/0.8.3/mia-flow-0.8.3-aarch64-apple-darwin.tar.gz"
+    sha256 "829a587aef39ed8f0cb61a0f87a36e84a5edc7da4a1e1c55dea6019a6cb1c9a6"
   else
-    url "https://github.com/mia-platform/flow-cli/releases/download/0.8.2/mia-flow-0.8.2-x86_64-apple-darwin.tar.gz"
-    sha256 "7240934e322eb26c3062ee5602a5d10870604d79216a078e950821bdc6a775fe"
+    url "https://github.com/mia-platform/flow-cli/releases/download/0.8.3/mia-flow-0.8.3-x86_64-apple-darwin.tar.gz"
+    sha256 "45e6b28c0c4295f1136bf9bced18665036054be82db992125c9ea016bde110d9"
   end
 
   def install
