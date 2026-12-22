@@ -5,16 +5,16 @@
 class MiaAiFoundry < Formula
   desc "Mia-Platform CLI for AI Foundry"
   homepage "https://www.mia-platform.eu"
-  version "0.1.0"
+  version "0.1.1"
 
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/mia-platform/ai-foundry-cli/releases/download/0.1.0/mia-ai-foundry-0.1.0-aarch64-apple-darwin.tar.gz"
-    sha256 "8fa326e13ada9952c64561839a9cf3c5d0fb70719b2b2971bd49b8eaa33e8e12"
+    url "https://github.com/mia-platform/ai-foundry-cli/releases/download/0.1.1/mia-ai-foundry-0.1.1-aarch64-apple-darwin.tar.gz"
+    sha256 "68d302e367440202c04c4896f5d38a467f9bfd95229f0ca7c419acca97ea4870"
   else
-    url "https://github.com/mia-platform/ai-foundry-cli/releases/download/0.1.0/mia-ai-foundry-0.1.0-x86_64-apple-darwin.tar.gz"
-    sha256 "958b2f425eabd9162dc47917b39cb32bf893da69c3dbd2b1f58ebddc40ec4c4b"
+    url "https://github.com/mia-platform/ai-foundry-cli/releases/download/0.1.1/mia-ai-foundry-0.1.1-x86_64-apple-darwin.tar.gz"
+    sha256 "a6e2c469801d5c28c69f226936e06bfe2438001458734f51f4be31bcd871e621"
   end
 
   def install
